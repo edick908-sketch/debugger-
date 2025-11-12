@@ -1,2 +1,2 @@
 # debugger-
-auto-correcting language and make suggestions 
+Auto-correcting language tool that makes suggestions.
